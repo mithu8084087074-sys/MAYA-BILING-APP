@@ -1,0 +1,6 @@
+{
+  "name": "MAYA BILLING APP",
+  "description": "Smart Billing, Smart Business — Complete GST & Non-GST billing, PDF invoicing, inventory, customer ledger, UPI upgrade workflow, and Super Owner Admin Dashboard.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
